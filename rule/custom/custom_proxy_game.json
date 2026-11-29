@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain_suffix": [
+       "easebar.com",
+        "eggyparty.com",
+        "neteasegames.com",
+        "g104.netease.com"
+      ]
+    }
+  ]
+}
