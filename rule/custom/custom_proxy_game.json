@@ -1,12 +1,17 @@
 {
   "version": 3,
   "rules": [
-    {
+    {"domain": [
+    "edge-metaclaw-http.c10r.facebook.com"
+  ],
       "domain_suffix": [
        "easebar.com",
         "eggyparty.com",
         "neteasegames.com",
-        "g104.netease.com"
+        "g104.netease.com",
+        "muse.ai",
+    "meta.ai",
+    "meta.com"
       ]
     }
   ]
