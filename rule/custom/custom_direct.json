@@ -37,7 +37,12 @@
         "weatherapi.market.xiaomi.com",
         "weatherapi.intl.xiaomi.com",
         "youdao.com",
-        "zhihu.com"
+        "zhihu.com",
+         "outlook.office365.com",
+        "smtp.office365.com",
+        "outlook.live.com",
+        "imap-mail.outlook.com",
+        "smtp-mail.outlook.com"
       ],
       "ip_cidr": [
         "47.115.49.124/32"
