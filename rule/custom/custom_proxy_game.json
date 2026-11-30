@@ -16,12 +16,15 @@
       ]
     },
     {
-      "domain": [
-        "smtp.gmail.com"
+      "domain_suffix": [
+        "gmail.com",
+        "googlemail.com"
       ],
       "port": [
         465,
-        587
+        587,
+        993,
+        995
       ]
     }
   ]
