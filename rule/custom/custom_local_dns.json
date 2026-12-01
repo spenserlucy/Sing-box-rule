@@ -4,6 +4,8 @@
     {
       "domain": [
         "mssdk.bytedance.com",
+        "imcloud.bytedance.com",
+        "rtc.bytedance.com",
         "www.toutiao.com",
         "m.toutiao.com",
         "mp.toutiao.com",
@@ -15,7 +17,7 @@
         "lf.toutiao.com"
       ],
       "domain_regex": [
-        "^(tnc[0-9]+|api[0-9]*|frontier|aweme|gecko|is|ib|ic|i|lf|ichannel|security)(-[a-z0-9-]+)?\\.(snssdk|toutiaoapi|zijieapi)\\.com$"
+        "^(tnc[0-9]+|api[0-9]*|imapi|im|frontier|aweme|gecko|is|ib|ic|i|lf|ichannel|security|passport|verify|polaris|webcast|notice|social|push|search[0-9]*|effect)(-[a-z0-9-]+)?\\.(snssdk|toutiaoapi|zijieapi)\\.com$"
       ],
       "domain_suffix": [
         "duolingo.cn",
@@ -27,11 +29,19 @@
         "smtp-mail.outlook.com",
         "weatherapi.market.xiaomi.com",
         "douyin.com",
-        "douyinvod.com",
-        "douyinpic.com",
+        "douyinact.com",
         "douyincdn.com",
-        "douyinstatic.com",
+        "douyinfe.com",
+        "douyinim.com",
         "douyinliving.com",
+        "douyinpay.com",
+        "douyinpic.com",
+        "douyinstatic.com",
+        "douyinvod.com",
+        "idouyinliving.com",
+        "idouyinpic.com",
+        "idouyinstatic.com",
+        "idouyinvod.com",
         "iesdouyin.com",
         "amemv.com",
         "toutiaoimg.com",
@@ -43,13 +53,18 @@
         "toutiaocloud.com",
         "toutiaocloud.net",
         "pstatp.com",
-        "byteimg.com",
+        "byteacctimg.com",
+        "bytecdn.cn",
         "bytecdntp.com",
+        "bytednsdoc.com",
+        "byteeffecttos.com",
         "bytegecko.com",
         "bytegoofy.com",
-        "bytednsdoc.com",
-        "bytecdn.cn",
+        "byteim.com",
+        "byteimg.com",
         "bytetos.com",
+        "ecombdapi.com",
+        "ecombdimg.com",
         "zjcdn.com",
         "ixigua.com",
         "365yg.com"
