@@ -2,6 +2,20 @@
   "version": 3,
   "rules": [
     {
+      "domain": [
+        "aweme.snssdk.com",
+        "aweme-hl.snssdk.com",
+        "aweme-eagle-hl.snssdk.com",
+        "frontier-aweme.snssdk.com",
+        "is.snssdk.com",
+        "ichannel.snssdk.com",
+        "gecko.snssdk.com",
+        "security.snssdk.com",
+        "mssdk.bytedance.com"
+      ],
+      "domain_regex": [
+        "^tnc[0-9]+-[a-z0-9-]+\\.(zijieapi|snssdk)\\.com$"
+      ],
       "domain_suffix": [
         "duolingo.cn",
         "duolingo.com",
@@ -10,7 +24,23 @@
         "outlook.live.com",
         "imap-mail.outlook.com",
         "smtp-mail.outlook.com",
-        "weatherapi.market.xiaomi.com"
+        "weatherapi.market.xiaomi.com",
+        "bdurl.net",
+        "douyin.com",
+        "douyinvod.com",
+        "douyinpic.com",
+        "douyincdn.com",
+        "douyinstatic.com",
+        "douyinliving.com",
+        "iesdouyin.com",
+        "amemv.com",
+        "byteimg.com",
+        "bytecdntp.com",
+        "bytegecko.com",
+        "bytetos.com",
+        "zjcdn.com",
+        "ixigua.com",
+        "365yg.com"
       ]
     }
   ]
