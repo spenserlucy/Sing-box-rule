@@ -4,8 +4,11 @@
     {
       "domain": [
         "mssdk.bytedance.com",
+        "mssdk-bu.bytedance.com",
         "imcloud.bytedance.com",
+        "pitaya.bytedance.com",
         "rtc.bytedance.com",
+        "www.bytedance.com",
         "www.toutiao.com",
         "m.toutiao.com",
         "mp.toutiao.com",
@@ -17,7 +20,8 @@
         "lf.toutiao.com"
       ],
       "domain_regex": [
-        "^(tnc[0-9]+|api[0-9]*|imapi|im|frontier|aweme|gecko|is|ib|ic|i|lf|ichannel|security|passport|verify|polaris|webcast|notice|social|push|search[0-9]*|effect)(-[a-z0-9-]+)?\\.(snssdk|toutiaoapi|zijieapi)\\.com$"
+        "^(tnc[0-9]*|api[0-9]*|imapi[0-9]*|im[0-9]*|frontier[0-9]*|aweme[0-9]*|gecko[0-9]*|mssdk[0-9]*|saveu[0-9]*|isub|ma[0-9]*|is|ib|ic|i|lf|ichannel|security|passport|verify|polaris[0-9]*|webcast[0-9]*|notice|social|push|search[0-9]*|effect|vcs|view|feedback-c|open|temai|tsearch)(-[a-z0-9-]+)?\\.(snssdk|toutiaoapi|zijieapi)\\.com$",
+        "^tnc[0-9]*-[a-z0-9-]+\\.bytedance\\.com$"
       ],
       "domain_suffix": [
         "duolingo.cn",
@@ -43,6 +47,7 @@
         "idouyinstatic.com",
         "idouyinvod.com",
         "iesdouyin.com",
+        "open-douyin.com",
         "amemv.com",
         "toutiaoimg.com",
         "toutiaovod.com",
@@ -52,22 +57,33 @@
         "toutiaopage.com",
         "toutiaocloud.com",
         "toutiaocloud.net",
-        "pstatp.com",
         "byteacctimg.com",
+        "bytemaimg.com",
+        "bytemastatic.com",
         "bytecdn.cn",
         "bytecdntp.com",
+        "bytedanceapi.com",
+        "bytedancevod.com",
         "bytednsdoc.com",
         "byteeffecttos.com",
         "bytegecko.com",
         "bytegoofy.com",
         "byteim.com",
-        "byteimg.com",
+        "bytescm.com",
         "bytetos.com",
+        "bdxiguaimg.com",
+        "bdxiguastatic.com",
+        "ibyteimg.com",
+        "ibytedtos.com",
         "ecombdapi.com",
         "ecombdimg.com",
         "zjcdn.com",
+        "ydycdn.cn",
+        "sjxydc.com",
         "ixigua.com",
-        "365yg.com"
+        "365yg.com",
+        "qishui.com",
+        "ttwebview.com"
       ]
     }
   ]
