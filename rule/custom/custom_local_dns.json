@@ -3,18 +3,19 @@
   "rules": [
     {
       "domain": [
-        "aweme.snssdk.com",
-        "aweme-hl.snssdk.com",
-        "aweme-eagle-hl.snssdk.com",
-        "frontier-aweme.snssdk.com",
-        "is.snssdk.com",
-        "ichannel.snssdk.com",
-        "gecko.snssdk.com",
-        "security.snssdk.com",
-        "mssdk.bytedance.com"
+        "mssdk.bytedance.com",
+        "www.toutiao.com",
+        "m.toutiao.com",
+        "mp.toutiao.com",
+        "so.toutiao.com",
+        "profile.toutiao.com",
+        "i.toutiao.com",
+        "is.toutiao.com",
+        "ic.toutiao.com",
+        "lf.toutiao.com"
       ],
       "domain_regex": [
-        "^tnc[0-9]+-[a-z0-9-]+\\.(zijieapi|snssdk)\\.com$"
+        "^(tnc[0-9]+|api[0-9]*|frontier|aweme|gecko|is|ib|ic|i|lf|ichannel|security)(-[a-z0-9-]+)?\\.(snssdk|toutiaoapi|zijieapi)\\.com$"
       ],
       "domain_suffix": [
         "duolingo.cn",
@@ -34,9 +35,21 @@
         "douyinliving.com",
         "iesdouyin.com",
         "amemv.com",
+        "toutiaoimg.com",
+        "toutiaovod.com",
+        "toutiaopic.com",
+        "toutiaostatic.com",
+        "toutiaocdn.com",
+        "toutiaopage.com",
+        "toutiaocloud.com",
+        "toutiaocloud.net",
+        "pstatp.com",
         "byteimg.com",
         "bytecdntp.com",
         "bytegecko.com",
+        "bytegoofy.com",
+        "bytednsdoc.com",
+        "bytecdn.cn",
         "bytetos.com",
         "zjcdn.com",
         "ixigua.com",
