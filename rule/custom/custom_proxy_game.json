@@ -3,7 +3,17 @@
   "rules": [
     {
       "domain": [
-        "edge-metaclaw-http.c10r.facebook.com"
+        "edge-metaclaw-http.c10r.facebook.com",
+        "edge-stun.facebook.com",
+        "genai-hatch-realtime.facebook.com",
+        "genai-kepler-realtime.facebook.com",
+        "genai-waveform-realtime.facebook.com",
+        "meta-ai-realtime.facebook.com",
+        "mo-realtime.facebook.com",
+        "wearable-ai-realtime.facebook.com",
+        "shortwave.facebook.com",
+        "meta.privacy-gateway.cloudflare.com",
+        "meta.hpke-keys.privacy-gateway.cloudflare.com"
       ],
       "domain_suffix": [
         "easebar.com",
@@ -12,7 +22,9 @@
         "g104.netease.com",
         "muse.ai",
         "meta.ai",
-        "meta.com"
+        "meta.com",
+        "metaaivm.com",
+        "atmeta.com"
       ]
     },
     {
