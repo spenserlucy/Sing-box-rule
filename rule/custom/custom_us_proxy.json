@@ -3,7 +3,8 @@
   "rules": [
     {
       "domain_suffix": [
-        "agentrouter.org"
+        "agentrouter.org",
+        "ps.air-outer.com"
       ]
     }
   ]
