@@ -5,6 +5,9 @@
       "domain_suffix": [
         "agentrouter.org",
         "ps.air-outer.com"
+      ],
+      "domain_keyword": [
+        "perplexity"
       ]
     }
   ]
