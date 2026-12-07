@@ -1,0 +1,19 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain_suffix": [
+        "ttwstatic.com",
+        "ttlivecdn.com",
+        "sgsnssdk.com",
+        "byteoversea.net",
+        "byteintl.com",
+        "byteintlstatic.com",
+        "tokopediax.com"
+      ],
+      "domain_regex": [
+        "(^|[.-])(va[0-9]*|sg[0-9]*|alisg[0-9]*|useast[0-9a-z]*|uswest[0-9a-z]*|maliva[0-9]*|ttp[0-9]*|tiktok[0-9a-z]*)([.-].*)?\\.(ibytedtos|ibyteimg|ttwebview)\\.com$"
+      ]
+    }
+  ]
+}
