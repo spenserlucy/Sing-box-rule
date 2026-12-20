@@ -2,9 +2,18 @@
   "version": 3,
   "rules": [
     {
+      "domain": [
+        "hacker-news.firebaseio.com",
+        "hn.algolia.com"
+      ],
       "domain_suffix": [
         "agentrouter.org",
-        "ps.air-outer.com"
+        "ps.air-outer.com",
+        "startupschool.org",
+        "twenty-icons.com",
+        "unslop.news",
+        "ycombinator.com",
+        "ycombinator.org"
       ],
       "domain_keyword": [
         "perplexity"
