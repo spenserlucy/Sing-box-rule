@@ -3,20 +3,34 @@
   "rules": [
     {
       "domain": [
+        "cdn.arkoselabs.com",
         "hacker-news.firebaseio.com",
-        "hn.algolia.com"
+        "hn.algolia.com",
+        "iframe.arkoselabs.com",
+        "twitter-api.arkoselabs.com",
+        "x-api.arkoselabs.com"
       ],
       "domain_suffix": [
         "agentrouter.org",
+        "funcaptcha.com",
+        "grok.com",
         "ps.air-outer.com",
         "startupschool.org",
+        "t.co",
         "twenty-icons.com",
+        "twimg.com",
+        "twitter.com",
         "unslop.news",
+        "x.ai",
+        "x.com",
         "ycombinator.com",
         "ycombinator.org"
       ],
       "domain_keyword": [
         "perplexity"
+      ],
+      "ip_cidr": [
+        "104.244.40.0/21"
       ]
     }
   ]
