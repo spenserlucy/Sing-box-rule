@@ -1,3 +1,4 @@
+
 {
   "version": 3,
   "rules": [
@@ -17,10 +18,12 @@
         "i.toutiao.com",
         "is.toutiao.com",
         "ic.toutiao.com",
-        "lf.toutiao.com"
+        "lf.toutiao.com",
+        "abtestvm.bytedance.com",
+        "ttwid.bytedance.com"
       ],
       "domain_regex": [
-        "^(tnc[0-9]*|api[0-9]*|imapi[0-9]*|im[0-9]*|frontier[0-9]*|aweme[0-9]*|gecko[0-9]*|mssdk[0-9]*|saveu[0-9]*|isub|ma[0-9]*|is|ib|ic|i|lf|ichannel|security|passport|verify|polaris[0-9]*|webcast[0-9]*|notice|social|push|search[0-9]*|effect|vcs|view|feedback-c|open|temai|tsearch)(-[a-z0-9-]+)?\\.(snssdk|toutiaoapi|zijieapi)\\.com$",
+        "^(tnc[0-9]*|api[0-9]*|imapi[0-9]*|im[0-9]*|frontier[0-9]*|aweme[0-9]*|gecko[0-9]*|mssdk[0-9]*|saveu[0-9]*|isub|ma[0-9]*|is|ib|ic|i|lf|ichannel|security|passport|verify|polaris[0-9]*|webcast[0-9]*|notice|social|push|search[0-9]*|effect|vcs|view|feedback-c|open|temai|tsearch|tp-pay|starling)(-[a-z0-9-]+)?\\.(snssdk|toutiaoapi|zijieapi)\\.com$",
         "^tnc[0-9]*-[a-z0-9-]+\\.bytedance\\.com$"
       ],
       "domain_suffix": [
@@ -83,7 +86,29 @@
         "ixigua.com",
         "365yg.com",
         "qishui.com",
-        "ttwebview.com"
+        "ttwebview.com",
+        "byteimg.com",
+        "pstatp.com",
+        "bsgslb.cn",
+        "bytecdn.com",
+        "byted-static.com",
+        "capcut.cn",
+        "draftstatic.com",
+        "editorjianying.com",
+        "faceu.com",
+        "faceu.mobi",
+        "jianying.com",
+        "ldhy.click",
+        "qtaeixd.com",
+        "ugsdk.cn",
+        "ulikecam.com",
+        "vegslb.com",
+        "vlabstatic.com",
+        "vlabvod.com",
+        "volccdn.com",
+        "wmzfylgdsz.com",
+        "wuchuyun.com",
+        "ydycdn.com"
       ]
     }
   ]
