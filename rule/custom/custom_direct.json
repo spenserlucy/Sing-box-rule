@@ -16,9 +16,7 @@
         "mssdk.bytedance.com",
         "pitaya.bytedance.com",
         "rtc.bytedance.com",
-        "s3.ap-southeast-1.amazonaws.com",
         "ttwid.bytedance.com",
-        "westonz-project-backup-20261024-86a4ff82.s3.ap-southeast-1.amazonaws.com",
         "ws.suyoua.com",
         "www.bytedance.com"
       ],
@@ -98,6 +96,8 @@
         "pstatp.com",
         "qishui.com",
         "qtaeixd.com",
+        "s3.ap-southeast-1.amazonaws.com",
+        "s3.dualstack.ap-southeast-1.amazonaws.com",
         "sina.com.cn",
         "sjxydc.com",
         "smtp-mail.outlook.com",
